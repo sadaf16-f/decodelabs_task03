@@ -108,4 +108,3 @@ SQL · SQLite · Python (for loading data into the database)
 
 ---
 
-*Part of a Data Analytics Internship portfolio — DecodeLabs, Batch 2026.*
